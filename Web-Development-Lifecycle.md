@@ -4,7 +4,7 @@ Het Analyseren van de opdracht was/is een heel belangrijk onderdeel. Aan het beg
 
 * Ontwerpen
 
-Ik heb een aantal schetsen gemaakt met een aantal ideeën die ik heb voor de user-story.
+Ik heb een aantal schetsen gemaakt met een aantal ideeën die ik heb om deze user-story te gaan uitwerken.
 
 * Bouwen
 * Integreren
