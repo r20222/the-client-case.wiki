@@ -15,8 +15,8 @@ Bij deze schetsen heb ik het als grootste en in het midden de belangrijke notifi
 Na deze schetsen te hebben gemaakt leek de laatste mij het beste, dus die ben ik gaan uitwerken als HiFi-wireframe op Figma. Zie hieronder het resultaat:
 ![image](https://user-images.githubusercontent.com/101579892/192807484-a6a4faf6-09fc-49e2-bacf-a7803298e6e4.png)
 
-De plaatsjes van agenda, dagboek, feitjes en berichten heb ik gehaald van pixabay.com.
-
+De plaatjes van agenda, dagboek, feitjes en berichten heb ik gehaald van pixabay.com.
+Ik heb twee mensen gevraagd om feedback op deze HiFi-wireframe, ze vonden het allebei heel mooi.
 
 * Bouwen
 * Integreren
