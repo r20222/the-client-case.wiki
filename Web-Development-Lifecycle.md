@@ -6,6 +6,12 @@ Het Analyseren van de opdracht was/is een heel belangrijk onderdeel. Aan het beg
 
 Ik heb een aantal schetsen gemaakt met een aantal ideeën die ik heb om deze user-story te gaan uitwerken.
 
+![IMG_20220928_161950](https://user-images.githubusercontent.com/101579892/192804720-22b26a06-4158-4ca8-af95-42bc03f2a8b5.jpg)
+![IMG_20220928_162028](https://user-images.githubusercontent.com/101579892/192805831-9800216f-a621-4e68-aa55-65f897b5bdba.jpg)
+![IMG_20220928_161914](https://user-images.githubusercontent.com/101579892/192805867-a69f5fe4-3ec6-47df-805f-df45798c9548.jpg)
+
+Bij deze schetsen heb ik het als grootste en in het midden de belangrijke notificaties gezet. Ook dacht ik dat het handig is om een agenda te hebben en dat daar belangrijke dagen zijn omcirkeld die je dan eventueel weer kan aanklikken met de notificatie erbij. Ook heb ik een knopje met dagboek toegevoegd en een chat functie omdat ik heb begrepen uit de briefing dat daar ook behoefte aan was zodat ouders makkelijk contact op kunnen nemen met elkaar. In deze schetsen heb ik ook al nagedacht over kleinere schermen.
+
 * Bouwen
 * Integreren
 * Testen
