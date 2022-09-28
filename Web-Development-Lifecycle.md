@@ -18,6 +18,11 @@ Na deze schetsen te hebben gemaakt leek de laatste mij het beste, dus die ben ik
 De plaatjes van agenda, dagboek, feitjes en berichten heb ik gehaald van pixabay.com.
 Ik heb twee mensen gevraagd om feedback op deze HiFi-wireframe, ze vonden het allebei heel mooi.
 
+Hieronder zie je mijn breakdown schets met pseudo-code:
+
+![IMG_20220928_171035](https://user-images.githubusercontent.com/101579892/192818477-44af18a4-08dc-473f-bc5e-88a80af35296.jpg)
+
+
 * Bouwen
 * Integreren
 * Testen
