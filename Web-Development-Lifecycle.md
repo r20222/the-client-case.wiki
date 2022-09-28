@@ -12,6 +12,10 @@ Ik heb een aantal schetsen gemaakt met een aantal ideeën die ik heb om deze use
 
 Bij deze schetsen heb ik het als grootste en in het midden de belangrijke notificaties gezet. Ook dacht ik dat het handig is om een agenda te hebben en dat daar belangrijke dagen zijn omcirkeld die je dan eventueel weer kan aanklikken met de notificatie erbij. Ook heb ik een knopje met dagboek toegevoegd en een chat functie omdat ik heb begrepen uit de briefing dat daar ook behoefte aan was zodat ouders makkelijk contact op kunnen nemen met elkaar. In deze schetsen heb ik ook al nagedacht over kleinere schermen.
 
+Na deze schetsen te hebben gemaakt leek de laatste mij het beste, dus die ben ik gaan uitwerken als HiFi-wireframe op Figma. Zie hieronder het resultaat:
+![image](https://user-images.githubusercontent.com/101579892/192807484-a6a4faf6-09fc-49e2-bacf-a7803298e6e4.png)
+
+
 * Bouwen
 * Integreren
 * Testen
