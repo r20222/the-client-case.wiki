@@ -16,7 +16,9 @@ Na deze schetsen te hebben gemaakt leek de laatste mij het beste, dus die ben ik
 ![image](https://user-images.githubusercontent.com/101579892/192807484-a6a4faf6-09fc-49e2-bacf-a7803298e6e4.png)
 
 De plaatjes van agenda, dagboek, feitjes en berichten heb ik gehaald van pixabay.com.
-Ik heb twee mensen gevraagd om feedback op deze HiFi-wireframe, ze vonden het allebei mooi.
+Ik heb drie mensen gevraagd om feedback op deze HiFi-wireframe, ze vonden mooi. Ik heb feedback gekregen dat het misschien mooier is om alle hoeken een beetje rond te maken en icoontjes te zoeken die een beetje in de zelfde stijl zijn. Dus ik heb mijn wireframe aangepast. Het vinden van icoontjes die goed bij elkaar passen is mij nog niet gelukt, maar misschien vind ik die later nog. Hieronder een foto van mijn aangepaste wireframe:
+![image](https://user-images.githubusercontent.com/101579892/193764198-33aa8f08-01f6-47ec-8cdc-78d5a3a56c56.png)
+
 
 Hieronder zie je mijn breakdown schets met pseudo-code:
 
