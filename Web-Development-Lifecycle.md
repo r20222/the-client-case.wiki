@@ -27,5 +27,34 @@ Hieronder zie je mijn breakdown schets met pseudo-code:
 
 
 * Bouwen
+
+Het opzetten van de html vond ik niet zo moeilijk. Het maken van de CSS vond ik wel moeilijk. Ik dacht na de grid opdrachten om het misschien te gaan maken met grid, maar dat is nog niet gelukt. dus ik heb het tot nu toe gemaakt zonder grid. Het lukt mij nog niet om de blauwe inline-blocks netsjes op een lijn naast elkaar te zetten. Ook snap ik nog niet hoe ik een navigatie uitklap menu maak.
+
+Het is mij nu gelukt om de woorden boven de blauwe inline-blocks te zetten door elk woord een id te geven en aan te geven in CSS welke positie die nodig heeft. Bekijk de code hieronder:
+```HTML
+<ul class="woorden">
+    <li id="kalender">Agenda</li>
+    <li id="dagboek">Dagboek</li>
+    <li id="vraagteken">Feitjes</li>
+    <li id="berichten">Berichten</li>
+</ul>
+```
+```CSS
+#kalender {
+right: 120px;
+}
+#dagboek {
+ left: 450px;
+}
+#vraagteken {
+ right: 500px;
+}
+#berichten {
+ left: 80px;
+}
+```
+
+Ik denk alleen dat er wel een makkelijkere manier moet zijn om dit te maken, misschien grid???
+
 * Integreren
 * Testen
