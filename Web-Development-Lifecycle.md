@@ -56,5 +56,9 @@ right: 120px;
 
 Ik denk alleen dat er wel een makkelijkere manier moet zijn om dit te maken, misschien grid???
 
+Zo ziet het er op dit moment uit:
+![image](https://user-images.githubusercontent.com/101579892/194351728-751e94a3-d2ae-4b3e-a946-89c4ff0ea935.png)
+
+
 * Integreren
 * Testen
