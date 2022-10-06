@@ -16,7 +16,7 @@ Na deze schetsen te hebben gemaakt leek de laatste mij het beste, dus die ben ik
 ![image](https://user-images.githubusercontent.com/101579892/192807484-a6a4faf6-09fc-49e2-bacf-a7803298e6e4.png)
 
 De plaatjes van agenda, dagboek, feitjes en berichten heb ik gehaald van pixabay.com.
-Ik heb drie mensen gevraagd om feedback op deze HiFi-wireframe, ze vonden het mooi. Ik heb feedback gekregen dat het misschien mooier is om alle hoeken een beetje rond te maken en icoontjes te zoeken die een beetje in de zelfde stijl zijn. Dus ik heb mijn wireframe aangepast. Het vinden van icoontjes die goed bij elkaar passen is mij nog niet gelukt, maar misschien vind ik die later nog. Hieronder een foto van mijn aangepaste wireframe:
+Ik heb drie mensen gevraagd om feedback op deze HiFi-wireframe, ze vonden het mooi. Ik heb feedback gekregen dat het misschien mooier is om alle hoeken een beetje rond te maken en icoontjes te zoeken die een beetje in de zelfde stijl zijn. Dus ik heb mijn wireframe aangepast. **Het vinden van icoontjes die goed bij elkaar passen is mij nog niet gelukt, maar misschien vind ik die later nog.** Hieronder een foto van mijn aangepaste wireframe:
 ![image](https://user-images.githubusercontent.com/101579892/193764669-b7a74c93-8c7a-43d7-8807-7af69e21f3bc.png)
 
 
@@ -28,7 +28,7 @@ Hieronder zie je mijn breakdown schets met pseudo-code:
 
 * Bouwen
 
-Het opzetten van de html vond ik niet zo moeilijk. Het maken van de CSS vond ik wel moeilijk. Ik dacht na de grid opdrachten om het misschien te gaan maken met grid, maar dat is nog niet gelukt. Dus ik heb het tot nu toe gemaakt zonder grid. Het lukt mij nog niet om de blauwe inline-blocks netjes op een lijn naast elkaar te zetten. Ook snap ik nog niet hoe ik een navigatie uitklap menu maak. Ook snap ik niet waarom de plaatjes niet in het midden van de blauwe blokjes komen te staan. Met padding en margin lijkt dit niet te lukken...
+Het opzetten van de html vond ik niet zo moeilijk. Het maken van de CSS vond ik wel moeilijk. Ik dacht na de grid opdrachten om het misschien te gaan maken met grid, maar dat is nog niet gelukt. Dus ik heb het tot nu toe gemaakt zonder grid. **Het lukt mij nog niet om de blauwe inline-blocks netjes op een lijn naast elkaar te zetten. Ook snap ik nog niet hoe ik een navigatie uitklap menu maak. Ook snap ik niet waarom de plaatjes niet in het midden van de blauwe blokjes komen te staan. Met padding en margin lijkt dit niet te lukken...**
 
 Het is mij nu gelukt om de woorden boven de blauwe inline-blocks te zetten door elk woord een id te geven en aan te geven in CSS welke positie die nodig heeft. Bekijk de code hieronder:
 ```HTML
