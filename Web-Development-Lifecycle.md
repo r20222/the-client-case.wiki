@@ -70,7 +70,7 @@ De notificatie div heb ik vervangen door section, hierdoor is er geen class meer
 ```
 
 
-**Ook snap ik nog niet hoe ik een navigatie uitklap menu maak.**
+**Ik snap niet hoe ik een navigatie uitklap menu maak.**
 
 Dit moet ik nog leren.
 
@@ -88,4 +88,9 @@ Zo ziet mijn meest geupdate versie eruit:
 
 
 * Integreren
+
+De website pagina staat nu online op: [Vini Mini The Client Case](r20222.github.io/the-client-case/)
+
 * Testen
+
+Op de vrijdag met code review heeft een klasgenoot mijn website getest en de code gecontroleerd en hierover issues gepost. Veel van deze issues heb ik al opgelost. Ik was onder andere bij img een alt attribute vergeten met korte uitleg van de afbeelding. Ook was er een issue over html semantics waardoor ik de div in section heb veranderd en span in h1 en h2.
