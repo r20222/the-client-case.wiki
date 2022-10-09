@@ -65,8 +65,9 @@ Dit is mij uiteindelijk wel gelukt met flexbox. Wel heb ik het design nu iets an
 Op dit plaatje is nog te zien dat het meer naar rechts is dan links, dus nog niet helemaal mooi in het midden. Dit bleek uiteindelijk te liggen aan de `<ul></ul>` en `<li></li>` elementen. Omdat het een list was ging die automatisch al iets verder van de linkerkant afstaan. Door deze list elementen te vervangen door `<div></div>` elementen kon dit worden opgelost.
 
 De notificatie div heb ik vervangen door section, hierdoor is er geen class meer nodig. De span elementen die ik had gebruikt heb ik vervangen met h1 en h2 elementen om zo beter te voldoen aan de html semantics. Bekijk de code hieronder:
-```HTML <section><h1>Datum</h1><h2>Geef vandaag pinda aan uw
-   kind.<br>(Persoonlijk advies van deze dag)</h2></section>```
+```HTML 
+<section><h1>Datum</h1><h2>Geef vandaag pinda aan uw kind.<br>(Persoonlijk advies van deze dag)</h2></section>
+```
 
 
 **Ook snap ik nog niet hoe ik een navigatie uitklap menu maak.**
