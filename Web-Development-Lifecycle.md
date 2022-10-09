@@ -89,7 +89,7 @@ Zo ziet mijn meest geupdate versie eruit:
 
 * Integreren
 
-De website pagina staat nu online op: [Vini Mini The Client Case](r20222.github.io/the-client-case/)
+De website pagina staat nu online op: [the-client-case-vini-mini](https://r20222.github.io/the-client-case/)
 
 * Testen
 
