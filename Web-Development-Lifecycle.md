@@ -30,27 +30,7 @@ Hieronder zie je mijn breakdown schets met pseudo-code:
 
 Het opzetten van de html vond ik niet zo moeilijk. Het maken van de CSS vond ik wel moeilijk. Ik dacht na de grid opdrachten om het misschien te gaan maken met grid, maar dat is nog niet gelukt. Dus ik heb het tot nu toe gemaakt zonder grid. 
 
-**Het lukt mij nog niet om de blauwe inline-blocks netjes op een lijn naast elkaar te zetten. **
-
-Dit is mij uiteindelijk wel gelukt met flexbox. Wel heb ik het design nu iets anders namelijk dat het woord in het blauwe vierkantje komt te staan. En ik heb het woord en het plaatje in een link element gezet. Door de link een flex-direction: column te geven kwam het woord boven het plaatje te staan. na dit en nog wat aanpassingen kwam het er zo uit te zien:
-![image](https://user-images.githubusercontent.com/101579892/194755095-88342c87-5dff-48b9-a2ae-8b9d457d9960.png)
-
-Op dit plaatje is nog te zien dat het meer naar rechts is dan links, dus nog niet helemaal mooi in het midden. Dit bleek uiteindelijk te liggen aan de `<ul></ul>` en `<li></li>` elementen. Omdat het een list was ging die automatisch al iets verder van de linkerkant afstaan. Door deze list elementen te vervangen door `<div></div>` elementen kon dit worden opgelost.
-
-De notificatie div heb ik vervangen door section, hierdoor is er geen class meer nodig. De span elementen die ik had gebruikt heb ik vervangen met h1 en h2 elementen om zo beter te voldoen aan de html semantics. Bekijk de code hieronder: ```HTML <section><h1>Datum</h1><h2>Geef vandaag pinda aan uw
-            kind.<br>(Persoonlijk advies van deze dag)</h2></section>```
-
-
-**Ook snap ik nog niet hoe ik een navigatie uitklap menu maak.**
-
-Dit moet ik nog leren.
-
-**Ik snap niet waarom de plaatjes niet in het midden van de blauwe blokjes komen te staan. Met padding en margin lijkt dit niet te lukken...**
-
-Dit is uiteindelijk wel goed gekoment door flexbox te gebruiken. Wel wordt het plaatje van het vraagteken iets uitgerekt. Maar dat vind ik voor nu geen probleem.
-
-
-Het is mij nu gelukt om de woorden boven de blauwe inline-blocks te zetten door elk woord een id te geven en aan te geven in CSS welke positie die nodig heeft. Bekijk de code hieronder:
+Het was gelukt om de woorden boven de blauwe inline-blocks te zetten door elk woord een id te geven en aan te geven in CSS welke positie die nodig heeft. Bekijk de code hieronder (later heb ik dit helemaal veranderd en verwijderd, bekijk beschrijving hieronder):
 ```HTML
 <ul class="woorden">
     <li id="kalender">Agenda</li>
@@ -74,10 +54,36 @@ right: 120px;
 }
 ```
 
-Ik denk alleen dat er wel een makkelijkere manier moet zijn om dit te maken, misschien grid???
-
-Zo ziet het er op dit moment uit:
+Zo ziet het er op dat moment uit:
 ![image](https://user-images.githubusercontent.com/101579892/194351728-751e94a3-d2ae-4b3e-a946-89c4ff0ea935.png)
+
+**Het lukt mij nog niet om de blauwe inline-blocks netjes op een lijn naast elkaar te zetten. **
+
+Dit is mij uiteindelijk wel gelukt met flexbox. Wel heb ik het design nu iets anders namelijk dat het woord in het blauwe vierkantje komt te staan. En ik heb het woord en het plaatje in een link element gezet. Door de link een flex-direction: column te geven kwam het woord boven het plaatje te staan. na dit en nog wat aanpassingen kwam het er zo uit te zien:
+![image](https://user-images.githubusercontent.com/101579892/194755095-88342c87-5dff-48b9-a2ae-8b9d457d9960.png)
+
+Op dit plaatje is nog te zien dat het meer naar rechts is dan links, dus nog niet helemaal mooi in het midden. Dit bleek uiteindelijk te liggen aan de `<ul></ul>` en `<li></li>` elementen. Omdat het een list was ging die automatisch al iets verder van de linkerkant afstaan. Door deze list elementen te vervangen door `<div></div>` elementen kon dit worden opgelost.
+
+De notificatie div heb ik vervangen door section, hierdoor is er geen class meer nodig. De span elementen die ik had gebruikt heb ik vervangen met h1 en h2 elementen om zo beter te voldoen aan de html semantics. Bekijk de code hieronder:
+```HTML <section><h1>Datum</h1><h2>Geef vandaag pinda aan uw
+   kind.<br>(Persoonlijk advies van deze dag)</h2></section>```
+
+
+**Ook snap ik nog niet hoe ik een navigatie uitklap menu maak.**
+
+Dit moet ik nog leren.
+
+**Ik snap niet waarom de plaatjes niet in het midden van de blauwe blokjes komen te staan. Met padding en margin lijkt dit niet te lukken...**
+
+Dit is uiteindelijk wel goed gekomen door flexbox te gebruiken. Wel wordt het plaatje van het vraagteken iets uitgerekt. Maar dat vind ik voor nu geen probleem.
+
+
+**uitklap icoontje**
+
+Ik heb nu ook het juiste icoontje gevonden voor de navigatie op google material symbols. Eerst wilde dit icoontje alleen maar onder de menu items komen te staan. dit kwam doordat `<a>` in CSS nog flex-direction: column had staan. Dit kwam omdat ik dat erin had gezet voor de blauwe vierkantjes. Door de blauwe vierkanten een eigen class te geven kon flex-direction: column weg uit a en kwam het uitklappijltje netjes naast de nav items.
+
+Zo ziet mijn meest geupdate versie eruit:
+![image](https://user-images.githubusercontent.com/101579892/194756121-59a7fff3-6b96-4018-ba20-5bb53ea8d6a9.png)
 
 
 * Integreren
