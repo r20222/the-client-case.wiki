@@ -93,4 +93,4 @@ De website pagina staat nu online op: [Vini Mini The Client Case](r20222.github.
 
 * Testen
 
-Op de vrijdag met code review heeft een klasgenoot mijn website getest en de code gecontroleerd en hierover issues gepost. Veel van deze issues heb ik al opgelost. Ik was onder andere bij img een alt attribute vergeten met korte uitleg van de afbeelding. Ook was er een issue over html semantics waardoor ik de div in section heb veranderd en span in h1 en h2.
+Op de vrijdag met code review heeft een klasgenoot mijn website getest en de code gecontroleerd en hierover issues gepost. Veel van deze issues heb ik al opgelost. Ik was onder andere bij img een alt attribute vergeten met korte uitleg van de afbeelding. Ook was er een issue over html semantics waardoor ik de div in section heb veranderd en span in h1 en h2. Ook had ik een issue dat je in het link element naar de CSS stylesheet geen type="text/css" hoeft te zetten. Dit is omdat CSS de enige soort stylesheet is waar je naar zou kunnen verwijzen, dus het is helemaal onnnodig en beter om die er niet in te vermelden.
