@@ -64,9 +64,13 @@ Dit is mij uiteindelijk wel gelukt met flexbox. Wel heb ik het design nu iets an
 
 Op dit plaatje is nog te zien dat het meer naar rechts is dan links, dus nog niet helemaal mooi in het midden. Dit bleek uiteindelijk te liggen aan de `<ul></ul>` en `<li></li>` elementen. Omdat het een list was ging die automatisch al iets verder van de linkerkant afstaan. Door deze list elementen te vervangen door `<div></div>` elementen kon dit worden opgelost. Maar achteraf had ik ook de padding van deze elementen naar 0 kunnen zetten, omdat dit dit kwam door de standaard padding waarde van ul en li.
 
-De notificatie div heb ik vervangen door section, hierdoor is er geen class meer nodig. De span elementen die ik had gebruikt heb ik vervangen met h1 en h2 elementen om zo beter te voldoen aan de html semantics. Bekijk de code hieronder:
+De notificatie div heb ik vervangen door section, hierdoor is er geen class meer nodig. De span elementen die ik had gebruikt heb ik vervangen met h2 en een p element, en de datum staat in een span element, om zo beter te voldoen aan de html semantics. Bekijk de code hieronder:
 ```HTML 
-<section><h1>Datum</h1><h2>Geef vandaag pinda aan uw kind.<br>(Persoonlijk advies van deze dag)</h2></section>
+<section>
+        <h2>Mededelingen van vandaag</h2>
+        <span>10-10-2022</span>
+        <p>Geef vandaag pinda aan uw kind.<br>(Persoonlijk advies van deze dag)</p>
+</section>
 ```
 
 
@@ -81,7 +85,12 @@ Dit is uiteindelijk wel goed gekomen door flexbox te gebruiken. Wel wordt het pl
 
 **uitklap icoontje**
 
-Ik heb nu ook het juiste icoontje gevonden voor de navigatie op google material symbols. Eerst wilde dit icoontje alleen maar onder de menu items komen te staan. dit kwam doordat `<a>` in CSS nog flex-direction: column had staan. Dit kwam omdat ik dat erin had gezet voor de blauwe vierkantjes. Door de blauwe vierkanten een eigen class te geven kon flex-direction: column weg uit a en kwam het uitklappijltje netjes naast de nav items.
+Ik heb nu ook het juiste icoontje gevonden voor de navigatie op google material symbols. Eerst wilde dit icoontje alleen maar onder de menu items komen te staan. dit kwam doordat `<a>` in CSS nog flex-direction: column had staan. Dit kwam omdat ik dat erin had gezet voor de blauwe vierkantjes. Door de blauwe vierkanten een eigen class te geven kon flex-direction: column weg uit a en kwam het uitklappijltje netjes naast de nav items. 
+
+Inmiddels heb ik het icoontje weer verwijderd omdat het niet netjes was dat het een button was binnen een link element. Dus ik heb een nieuw plaatje gevonden en die er als img met class="pijltje" erin gezet:
+```HTML
+<li><a href="">Voor Mini <img class="pijltje" src="assets/img/pijltje.webp"></a></li>
+```
 
 Zo ziet mijn meest geupdate versie eruit:
 ![image](https://user-images.githubusercontent.com/101579892/194756121-59a7fff3-6b96-4018-ba20-5bb53ea8d6a9.png)
