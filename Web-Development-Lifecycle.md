@@ -92,8 +92,11 @@ Inmiddels heb ik het icoontje weer verwijderd omdat het niet netjes was dat het 
 <li><a href="">Voor Mini <img class="pijltje" src="assets/img/pijltje.webp"></a></li>
 ```
 
-Zo ziet mijn meest geupdate versie eruit:
+Zo ziet mijn meest geupdate versie eruit op 09-10-2022:
 ![image](https://user-images.githubusercontent.com/101579892/194756121-59a7fff3-6b96-4018-ba20-5bb53ea8d6a9.png)
+
+Ik heb van de docent feedback gehad op mijn HTML code en heb hier ook gelijk iets mee gedaan, ik heb uitleg toegevoegd over de pagina. Zoals wat wat is en wat je ermee kan. Nu ziet het er zo uit(helaas past de hele pagina nu niet meer op 1 screenshot):
+![image](https://user-images.githubusercontent.com/101579892/194884217-720d9176-3a4b-4803-a85a-e2dd31871af8.png)
 
 
 * Integreren
