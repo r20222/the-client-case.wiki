@@ -62,7 +62,7 @@ Zo ziet het er op dat moment uit:
 Dit is mij uiteindelijk wel gelukt met flexbox. Wel heb ik het design nu iets anders namelijk dat het woord in het blauwe vierkantje komt te staan. En ik heb het woord en het plaatje in een link element gezet. Door de link een flex-direction: column te geven kwam het woord boven het plaatje te staan. na dit en nog wat aanpassingen kwam het er zo uit te zien:
 ![image](https://user-images.githubusercontent.com/101579892/194755095-88342c87-5dff-48b9-a2ae-8b9d457d9960.png)
 
-Op dit plaatje is nog te zien dat het meer naar rechts is dan links, dus nog niet helemaal mooi in het midden. Dit bleek uiteindelijk te liggen aan de `<ul></ul>` en `<li></li>` elementen. Omdat het een list was ging die automatisch al iets verder van de linkerkant afstaan. Door deze list elementen te vervangen door `<div></div>` elementen kon dit worden opgelost.
+Op dit plaatje is nog te zien dat het meer naar rechts is dan links, dus nog niet helemaal mooi in het midden. Dit bleek uiteindelijk te liggen aan de `<ul></ul>` en `<li></li>` elementen. Omdat het een list was ging die automatisch al iets verder van de linkerkant afstaan. Door deze list elementen te vervangen door `<div></div>` elementen kon dit worden opgelost. Maar achteraf had ik ook de padding van deze elementen naar 0 kunnen zetten, omdat dit dit kwam door de standaard padding waarde van ul en li.
 
 De notificatie div heb ik vervangen door section, hierdoor is er geen class meer nodig. De span elementen die ik had gebruikt heb ik vervangen met h1 en h2 elementen om zo beter te voldoen aan de html semantics. Bekijk de code hieronder:
 ```HTML 
