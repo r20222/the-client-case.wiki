@@ -106,6 +106,11 @@ zo ziet mijn meest geupdate versie eruit:
 En hieronder zie je hoe het eruit ziet met een mediaquery op een telefoon:
 ![image](https://user-images.githubusercontent.com/101579892/195048878-75d86cc4-eb72-44a5-ae37-c2edd56348dc.png)
 
+```CSS
+@media screen and (max-width: 1133px)
+```
+Het breakpoint van de mediaquery heb ik laten zijn bij 1133px.
+
 Ik heb de menu items laten verdwijnen door de volgende code te gebruiken:
 ```CSS
 nav > ul > li:nth-child(2) {
