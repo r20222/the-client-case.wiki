@@ -103,6 +103,31 @@ Ik heb gisterenmiddag weer een aantal wijzigingen toegevoegd. Nu staat alles net
 zo ziet mijn meest geupdate versie eruit:
 ![image](https://user-images.githubusercontent.com/101579892/195023437-3b72a848-c483-451e-92cc-347b46fb60d4.png)
 
+En hieronder zie je hoe het eruit ziet met een mediaquery op een telefoon:
+![image](https://user-images.githubusercontent.com/101579892/195048878-75d86cc4-eb72-44a5-ae37-c2edd56348dc.png)
+
+Ik heb de menu items laten verdwijnen door de volgende code te gebruiken:
+```CSS
+nav > ul > li:nth-child(2) {
+        display:none;
+      }
+```
+En andersom heb ik ook het menu item laten verschijnen.
+
+Door bovenaan de nav items position: fixed te geven blijven ze bij het scrollen bovenin hangen.
+Ik heb in de html een div gemaakt zodat de achtergrond van de nav wit is en ook meescrollt naar onderen. Door de andere items een z-index van -1 te geven was het mij gelukt om deze items eronder te laten verdwijnen.
+
+```CSS
+#witte-achtergrond {
+        background-color: white;
+        position: fixed;
+        width: 100%;
+        height:140px;
+        margin-top:-20px;
+        margin-left:-10px;
+    } 
+```
+
 
 
 
