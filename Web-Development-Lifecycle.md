@@ -98,6 +98,15 @@ Zo ziet mijn meest geupdate versie eruit op 09-10-2022:
 Ik heb van de docent feedback gehad op mijn HTML code en heb hier ook gelijk iets mee gedaan, ik heb uitleg toegevoegd over de pagina. Zoals wat wat is en wat je ermee kan. Nu ziet het er zo uit(helaas past de hele pagina nu niet meer op 1 screenshot):
 ![image](https://user-images.githubusercontent.com/101579892/194884217-720d9176-3a4b-4803-a85a-e2dd31871af8.png)
 
+Ik heb gisterenmiddag weer een aantal wijzigingen toegevoegd. Nu staat alles netjes op een pagina, en ik heb ook een mediaquery toegevoegd zodat je de website kan bekijken op een telefoon.
+
+zo ziet mijn meest geupdate versie eruit:
+![image](https://user-images.githubusercontent.com/101579892/195023437-3b72a848-c483-451e-92cc-347b46fb60d4.png)
+
+
+
+
+
 
 * Integreren
 
