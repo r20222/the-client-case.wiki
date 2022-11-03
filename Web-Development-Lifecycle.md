@@ -1,8 +1,8 @@
-* Analyseren
+## Analyseren
 
 Het Analyseren van de opdracht was/is een heel belangrijk onderdeel. Aan het begin mocht iedereen een bedrijf kiezen waar je een opdracht voor zou willen doen. Ik heb gekozen voor Vini Mini: [Vini Mini](https://vinimini.nl/). Vini Mini heeft als doel om voedselallergieën in kinderen en toekomstige generaties te voorkomen. We hebben op school een briefing hierover gehad van Jozien Boersma en Laurie Lancee. Na deze briefing wisten we veel meer over wat Vini Mini is en wat ze willen. Hier hebben mijn groepje en ik een debriefing over geschreven en opgestuurd naar de opdrachtgevers. Deze debriefing is te vinden in Microsoft Teams. Verder heb ik bij het Analyseren de huidige website van Vini Mini doorgenomen en ook de styleguide/brandboek bekeken waarin staat welke kleuren en plaatjes we kunnen gaan gebruiken voor het ontwerp. Helaas is het bestand een beetje onscherp en is het niet te lezen wat de kleurcodes zijn, en kunnen de afbeeldingen ook niet gemakkelijk uit dit bestand worden gehaald. Iedereen in ons groepje moest een user-story kiezen en moet deze individueel gaan uitwerken. Ik heb de volgende user-story gekozen: Als ouder wil ik bij het openen van Mijn Vini Mini persoonlijk advies behorende bij de betreffende dag kunnen lezen, zodat de kans op een allergische reactie bij mijn kind kleiner wordt: [User-Story](https://github.com/fdnd-agency/vini-mini/issues/11). Ik had gelijk een idee, namelijk dat je gelijk na het inloggen een in het oog vallende notificatiescherm krijgt met de datum en de belangrijke mededelingen van dat moment. 
 
-* Ontwerpen
+## Ontwerpen
 
 Ik heb een aantal schetsen gemaakt met een aantal ideeën die ik heb om deze user-story te gaan uitwerken.
 
@@ -26,7 +26,7 @@ Hieronder zie je mijn breakdown schets met pseudo-code:
 ![IMG_20220928_171035](https://user-images.githubusercontent.com/101579892/192818477-44af18a4-08dc-473f-bc5e-88a80af35296.jpg)
 
 
-* Bouwen
+## Bouwen
 
 Het opzetten van de html vond ik niet zo moeilijk. Het maken van de CSS vond ik wel moeilijk. Ik dacht na de grid opdrachten om het misschien te gaan maken met grid, maar dat is nog niet gelukt. Dus ik heb het tot nu toe gemaakt zonder grid. 
 
@@ -138,10 +138,10 @@ Ik heb in de html een div gemaakt zodat de achtergrond van de nav wit is en ook 
 
 
 
-* Integreren
+## Integreren
 
 De website pagina staat nu online op: [the-client-case-vini-mini](https://r20222.github.io/the-client-case/)
 
-* Testen
+## Testen
 
 Op de vrijdag met code review heeft een klasgenoot mijn website getest en de code gecontroleerd en hierover issues gepost. Veel van deze issues heb ik al opgelost. Ik was onder andere bij img een alt attribute vergeten met korte uitleg van de afbeelding. Ook was er een issue over html semantics waardoor ik de div in section heb veranderd en span in h1 en h2. Ook had ik een issue dat je in het link element naar de CSS stylesheet geen type="text/css" hoeft te zetten. Dit is omdat CSS de enige soort stylesheet is waar je naar zou kunnen verwijzen, dus het is helemaal onnnodig en beter om die er niet in te vermelden.
